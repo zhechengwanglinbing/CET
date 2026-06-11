@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>考试成绩查询演示 - 成绩列表</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-strip">
+    <strong>演示页面</strong>
+    <span>非官方网站，成绩为示例数据。</span>
+  </div>
+
+  <header class="site-header">
+    <div class="site-logo">
+      <div class="round-mark">D</div>
+      <div>
+        <h1>考试服务演示网</h1>
+        <p>DEMO EDUCATION EXAM SERVICE</p>
+      </div>
+    </div>
+    <nav class="top-links" aria-label="辅助链接">
+      <a href="#">关于我们</a>
+      <span>|</span>
+      <a href="#">ENGLISH</a>
+      <div class="search-box">
+        <input type="search" placeholder="请输入关键字">
+        <button type="button" aria-label="搜索">⌕</button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="main-nav" aria-label="主导航">
+    <a class="home" href="index.html">⌂</a>
+    <a href="#">考试资讯</a>
+    <a href="#">公示公告</a>
+    <a href="#">考试项目</a>
+    <a href="#">考试报名</a>
+    <a class="active" href="query.html">成绩查询</a>
+    <a href="#">证书查询</a>
+    <a href="#">考试研究</a>
+  </nav>
+
+  <div class="crumb-bar">
+    <span>⌂ 首页 &gt; 成绩查询</span>
+    <span>个人中心 | 退出</span>
+  </div>
+
+  <main class="result-wrap">
+    <ol class="steps result-steps">
+      <li class="done"><span>1</span>选择考试科目</li>
+      <li class="done"><span>2</span>输入查询条件</li>
+      <li class="done"><span>3</span>查看成绩列表</li>
+      <li><span>4</span>查看成绩详情</li>
+    </ol>
+
+    <h2 id="resultTitle">全国大学英语四级考试(CET4)成绩列表</h2>
+    <div class="identity-row">
+      <strong>姓名：<span id="resultName"></span></strong>
+      <strong>证件号码：<span id="resultId"></span></strong>
+    </div>
+
+    <div class="table-scroll">
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th>考试时间</th>
+            <th>学校</th>
+            <th>笔试总分</th>
+            <th>口试等级</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="scoreRows"></tbody>
+      </table>
+    </div>
+
+    <p class="notice">注：本页面为静态演示，所有成绩均为示例数据，不代表真实考试结果。</p>
+    <div class="result-actions">
+      <a class="query-btn" href="query.html">返回查询条件</a>
+      <button class="orange-btn" type="button" id="downloadDemo">下载成绩单样例</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

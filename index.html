@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>考试成绩查询演示 - 登录</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+  <header class="demo-strip">
+    <strong>演示页面</strong>
+    <span>非官方网站，不提供真实查询服务。</span>
+  </header>
+
+  <main class="login-shell">
+    <section class="brand-corner" aria-label="页面标识">
+      <div class="demo-logo">DEMO</div>
+      <div>
+        <h1>考试服务演示中心</h1>
+        <p>成绩查询流程静态原型</p>
+      </div>
+    </section>
+
+    <section class="exam-cloud" aria-hidden="true">
+      <span class="tag tag-a">中小学教师资格考试</span>
+      <span class="tag tag-b">同等学力申请硕士学位考试</span>
+      <span class="tag tag-c">全国大学英语四、六级考试</span>
+      <span class="tag tag-d">全国计算机等级考试</span>
+      <span class="tag tag-e">全国外语水平考试</span>
+      <span class="tag tag-f">书画等级考试</span>
+      <span class="tag tag-g">剑桥商务英语证书考试</span>
+      <span class="tag tag-h">全国英语等级考试</span>
+    </section>
+
+    <section class="login-card">
+      <div class="card-heading">
+        <h2>考生登录</h2>
+        <a href="#" aria-label="演示注册链接">没有账号?立即注册</a>
+      </div>
+
+      <form id="loginForm">
+        <label>
+          姓名
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="请输入姓名" required>
+        </label>
+        <label>
+          证件号码
+          <input id="idNumber" name="idNumber" type="text" inputmode="numeric" placeholder="请输入证件号码" required>
+        </label>
+        <label>
+          验证码
+          <div class="captcha-row">
+            <input id="captcha" name="captcha" type="text" placeholder="不区分大小写" required>
+            <button class="captcha-code" type="button" id="refreshCaptcha" aria-label="刷新验证码">F8tc</button>
+          </div>
+        </label>
+
+        <button class="primary-btn" type="submit">登 录</button>
+      </form>
+
+      <div class="other-login">
+        <span>其他方式登录</span>
+        <button type="button" class="id-login">数字身份</button>
+        <p>国家网络身份认证演示</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

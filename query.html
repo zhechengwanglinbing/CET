@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>考试成绩查询演示 - 查询条件</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-strip">
+    <strong>演示页面</strong>
+    <span>非官方网站，页面数据仅用于静态展示。</span>
+  </div>
+
+  <header class="site-header">
+    <div class="site-logo">
+      <div class="round-mark">D</div>
+      <div>
+        <h1>考试服务演示网</h1>
+        <p>DEMO EDUCATION EXAM SERVICE</p>
+      </div>
+    </div>
+    <nav class="top-links" aria-label="辅助链接">
+      <a href="#">关于我们</a>
+      <span>|</span>
+      <a href="#">ENGLISH</a>
+      <div class="search-box">
+        <input type="search" placeholder="请输入关键字">
+        <button type="button" aria-label="搜索">⌕</button>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="main-nav" aria-label="主导航">
+    <a class="home" href="index.html">⌂</a>
+    <a href="#">考试资讯</a>
+    <a href="#">公示公告</a>
+    <a href="#">考试项目</a>
+    <a href="#">考试报名</a>
+    <a class="active" href="query.html">成绩查询</a>
+    <a href="#">证书查询</a>
+    <a href="#">考试研究</a>
+  </nav>
+
+  <div class="crumb-bar">
+    <span>⌂ 首页 &gt; 成绩查询</span>
+    <span>个人中心 | 退出</span>
+  </div>
+
+  <main class="content-layout">
+    <section class="query-main">
+      <ol class="steps">
+        <li class="done"><span>1</span>选择考试科目</li>
+        <li class="done"><span>2</span>输入查询条件</li>
+        <li><span>3</span>查看成绩列表</li>
+        <li><span>4</span>查看成绩详情</li>
+      </ol>
+
+      <h2>全国大学英语四、六级考试（含口试）<br>成绩查询</h2>
+
+      <form id="queryForm" class="query-form">
+        <label>
+          <span>考试科目：</span>
+          <select id="examSubject" required>
+            <option value="">请选择考试科目</option>
+            <option value="CET-4">全国大学英语四级考试(CET-4)</option>
+            <option value="CET-6">全国大学英语六级考试(CET-6)</option>
+          </select>
+        </label>
+        <label>
+          <span>姓　　名：</span>
+          <input id="queryName" type="text" required>
+        </label>
+        <p class="field-note">默认为登录演示页面输入的姓名</p>
+        <label>
+          <span>证件号码：</span>
+          <input id="queryId" type="text" required>
+        </label>
+        <p class="field-note">默认为登录演示页面输入的证件号码</p>
+        <button class="query-btn" type="submit">查询</button>
+      </form>
+
+      <aside class="warm-tip">
+        <strong>温馨提示：</strong>
+        <p>如果姓名和证件号码需要修改，可在查询输入框中调整；本演示不会连接任何真实查询系统。</p>
+      </aside>
+    </section>
+
+    <aside class="side-panel">
+      <section>
+        <h3>操作说明</h3>
+        <p>1、选择考试科目，点击查询按钮进行查询。</p>
+        <p>2、如果本人信息正确，对应考试的成绩信息将在下一个页面列出。</p>
+        <p>3、姓名和证件号码默认为登录演示页面输入的信息。</p>
+      </section>
+      <section>
+        <h3>常见问题</h3>
+        <p>Q1：查询的范围和内容?</p>
+        <p>Q2：何时开始提供电子成绩报告单?</p>
+        <p>Q3：为什么无法查询到成绩报告单?</p>
+        <p>Q4：电子成绩报告单是否有期限?</p>
+      </section>
+      <section>
+        <h3>联系我们</h3>
+        <p>query@example.edu.cn</p>
+        <p>010-00000000</p>
+        <p>工作日 上午：08:30-12:00</p>
+        <p>下午：13:00-16:30</p>
+      </section>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
